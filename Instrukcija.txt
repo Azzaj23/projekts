@@ -1,0 +1,104 @@
+1. Programmas apraksts
+
+Bibliotēkas vadības sistēma ir datorprogramma, kas ļauj ērti pārvaldīt skolas bibliotēkas grāmatas. Sistēma nodrošina grāmatu pievienošanu, dzēšanu, meklēšanu, izsniegšanu skolēniem un atgriešanu.
+
+2. Programmas palaišana
+
+	1. Atver mapi ar programmu.
+
+	2. Palaid failu: main.py
+
+	3. Atvērsies logs “Bibliotēkas vadības sistēma
+
+3. Galvenais logs
+
+Programmā redzami:
+
+grāmatu saraksts
+meklēšanas lauks
+darbību pogas
+grāmatu statuss un izsniegšanas informācija
+
+4. Funkcijas
+
+4.1 Grāmatu pievienošana
+Ievadi grāmatas nosaukumu
+Ievadi autoru
+Nospied “Pievienot”
+
+Grāmata parādīsies saraksta apakšā kā pieejama.
+
+4.2 Grāmatas dzēšana
+Izvēlies grāmatu sarakstā
+Nospied “Dzēst”
+
+Grāmata tiks izņemta no sistēmas.
+
+4.3 Grāmatas izsniegšana
+Izvēlies grāmatu
+Nospied “Izsniegt”
+Atvērsies logs ar skolēnu sarakstu
+Izvēlies skolēnu
+Nospied “Apstiprināt”.
+
+Grāmatas statusā parādīsies skolēna vārds, kam tā izsniegta.
+
+4.4 Grāmatas atgriešana
+Izvēlies izsniegto grāmatu
+Nospied “Atgriezt”
+
+Grāmata atkal kļūst “Pieejama”.
+
+4.6 Rādīt tikai pieejamās grāmatas
+Nospied “Rādīt tikai pieejamās”
+
+Sarakstā būs redzamas tikai brīvās grāmatas.
+
+4.7 Rādīt visas grāmatas
+Nospied “Rādīt visas”
+
+Parādās viss bibliotēkas saturs.
+
+
+5. Grāmatu statuss
+
+Katras grāmatas statusā var būt:
+
+Pieejama – grāmata nav izsniegta
+Izsniegta – grāmata ir pie skolēna, tiek parādīts viņa vārds.
+
+6. Skolēnu izvēle
+
+Izsniegšanas laikā var izvēlēties skolēnu no saraksta:
+
+20 iedomātie skolēni no 10.a klases
+katram redzams vārds un klase (10.a).
+
+7. Ieteikumi lietotājam:
+
+Vienmēr izvēlies grāmatu pirms darbībām
+Neaizver programmu izsniegšanas laikā
+Izmanto meklēšanu, ja grāmatu ir daudz.
+
+8. Problēmu risināšana
+
+Programma neieslēdzas:
+Pārliecinies, ka ir instalēts Python.
+
+Nekas neparādās:
+Palaid programmu no tās pašas mapes.
+
+Kļūdas darbībā:
+Aizver un atver programmu no jauna.
+
+9. Datubāze
+
+Grāmatu nosaukumi, autori un statusi ir saglabāti lokālajā datubāzē, tāpēc aizverot programmu iformācija nepazūd.
+
+10. Secinājums
+
+Šī sistēma palīdz:
+
+viegli pārvaldīt bibliotēku
+sekot grāmatu kustībai
+uzlabot darba organizāciju skolā.

@@ -1,0 +1,212 @@
+[
+    {
+        "id": 1,
+        "title": "Alķīmiķis",
+        "author": "Paulo Coelho",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 2,
+        "title": "Mazais princis",
+        "author": "Antuāns de Sent-Ekziperī",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 3,
+        "title": "1984",
+        "author": "Džordžs Orvels",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 4,
+        "title": "Dzīvnieku ferma",
+        "author": "Džordžs Orvels",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 5,
+        "title": "Hobits",
+        "author": "Dž. R. R. Tolkīns",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 6,
+        "title": "Gredzenu pavēlnieks",
+        "author": "Dž. R. R. Tolkīns",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 7,
+        "title": "Harijs Poters un Filozofu akmens",
+        "author": "Dž. K. Roulinga",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 8,
+        "title": "Da Vinči kods",
+        "author": "Dens Brauns",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 9,
+        "title": "Šerloks Holmss",
+        "author": "Artūrs Konans Doils",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 10,
+        "title": "Frankenšteins",
+        "author": "Mērija Šellija",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 11,
+        "title": "Drakula",
+        "author": "Bram Stokers",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 12,
+        "title": "Mobijs Diks",
+        "author": "Hermans Melvils",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 13,
+        "title": "Pride and Prejudice",
+        "author": "Džeina Ostina",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 14,
+        "title": "Lielais Getsbijs",
+        "author": "F. Skots Ficdžeralds",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 15,
+        "title": "Mērija Popinsa",
+        "author": "P. L. Travers",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 16,
+        "title": "Bada spēles",
+        "author": "Suzanna Kolinsa",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 17,
+        "title": "Daudz laimes, Jāni",
+        "author": "Latviešu autors",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 18,
+        "title": "Zvejnieka dēls",
+        "author": "Vilis Lācis",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 19,
+        "title": "Mērnieku laiki",
+        "author": "Reinis un Matīss Kaudzītes",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 20,
+        "title": "Ugunszīme",
+        "author": "Regīna Ezera",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 21,
+        "title": "Nāves ēnā",
+        "author": "Jānis Poruks",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 22,
+        "title": "Staburaga bērni",
+        "author": "Valdis",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 23,
+        "title": "Zaļā zeme",
+        "author": "Andrejs Upīts",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 24,
+        "title": "Klusā grāmata",
+        "author": "Anonīms",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 25,
+        "title": "Baltā grāmata",
+        "author": "Imants Ziedonis",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 26,
+        "title": "Zelta zirgs",
+        "author": "Rainis",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 27,
+        "title": "Spēlēju, dancoju",
+        "author": "Rainis",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 28,
+        "title": "Uguns un nakts",
+        "author": "Rainis",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 29,
+        "title": "Pūt, vējiņi",
+        "author": "Rainis",
+        "status": "Pieejama",
+        "student": ""
+    },
+    {
+        "id": 30,
+        "title": "Lāčplēsis",
+        "author": "Andrejs Pumpurs",
+        "status": "Pieejama",
+        "student": ""
+    }
+]
